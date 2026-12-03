@@ -1,0 +1,91 @@
+/* ============================================================
+   MEDIATRIXZ — Responsive Breakpoints
+   ============================================================ */
+
+/* Large tablets */
+@media (max-width: 1100px){
+  .nav__links{gap:24px}
+  .nav__link{font-size:12px}
+  .about__grid{gap:50px}
+  .contact__inner{grid-template-columns:1fr;gap:50px}
+  .footer__top{grid-template-columns:1fr;gap:40px}
+}
+
+/* Tablets */
+@media (max-width: 900px){
+  .section{padding:100px 0}
+  .nav__links,.nav__cta{display:none}
+  .nav__burger{display:block}
+
+  .hero{padding:120px 0 60px}
+  .hero__title{font-size:clamp(2.4rem,11vw,5rem)}
+  .hero__ring{display:none}
+
+  .about__grid{grid-template-columns:1fr;gap:50px}
+  .about__visual{aspect-ratio:1/1;max-width:520px}
+
+  .services__head{flex-direction:column;align-items:flex-start}
+  .service{grid-template-columns:50px 1fr auto;gap:20px}
+  .service__title{font-size:clamp(1.4rem,4vw,2rem)}
+
+  .work__grid{grid-template-columns:1fr}
+  .work__item:nth-child(odd){transform:none}
+
+  .journal__grid{grid-template-columns:1fr}
+
+  .process__steps{grid-template-columns:repeat(2,1fr)}
+  .process__step{border-bottom:1px solid rgba(17,16,20,0.12)}
+  .process__step:nth-child(odd){border-left:1px solid rgba(17,16,20,0.12)}
+
+  .contact__form{padding:32px}
+
+  .footer__cols{grid-template-columns:repeat(2,1fr)}
+}
+
+/* Mobile */
+@media (max-width: 600px){
+  .container{padding:0 20px}
+  .section{padding:80px 0}
+  .headline{font-size:clamp(2rem,9vw,3rem)}
+  .body-lg{font-size:1rem}
+
+  .nav__inner{padding:0 20px}
+
+  .hero{padding:110px 0 50px;min-height:auto}
+  .hero__title{font-size:clamp(2.2rem,12vw,4rem);line-height:0.96}
+  .hero__desc{font-size:1rem}
+  .hero__actions{flex-direction:column;align-items:stretch}
+  .hero__actions .btn{width:100%}
+  .hero__meta{flex-direction:column;align-items:flex-start;gap:10px}
+  .hero__meta .dot{display:none}
+  .hero__scroll{display:none}
+  .hero__orb{filter:blur(50px);opacity:0.4}
+
+  .about__visual-badge{flex-direction:column;align-items:flex-start;gap:6px}
+
+  .service{grid-template-columns:1fr;gap:16px;padding:32px 0}
+  .service:hover{padding-left:0;padding-right:0}
+  .service__num{font-size:12px}
+  .service__arrow{width:40px;height:40px;position:absolute;top:32px;right:0}
+  .service__title{padding-right:60px}
+  .service__title .sub{font-size:13px}
+
+  .process__steps{grid-template-columns:1fr}
+  .process__step{border-right:1px solid rgba(17,16,20,0.12)!important}
+
+  .contact{padding:100px 0}
+  .contact__form{padding:24px}
+  .form-row{grid-template-columns:1fr}
+
+  .footer__cols{grid-template-columns:1fr;gap:32px}
+  .footer__bottom{flex-direction:column;text-align:left}
+
+  .mobile-menu{padding:0 24px}
+  .mobile-menu__link{font-size:clamp(1.8rem,8vw,2.6rem)}
+}
+
+/* Very small */
+@media (max-width: 380px){
+  .hero__title{font-size:clamp(1.9rem,11vw,2.8rem)}
+  .nav__logo-text{display:none}
+}
